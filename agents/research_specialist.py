@@ -5,7 +5,7 @@ from crewai_tools import SerperDevTool
 
 # LLM configurations - Agent specific config
 model = os.getenv("RESEARCH_AGENT_LLM")
-temperature = float(os.getenv("RESEARCH_AGENT_TEMPERATURE"))
+temperature = float(os.getenv("RESEARCH_AGENT_TEMPERATURE", "0.7"))
 
 llm = LLM(
     model=model,
